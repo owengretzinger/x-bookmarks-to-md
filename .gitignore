@@ -3,4 +3,5 @@
 bookmarks.jsonl
 bookmarks/
 .env
+.env.*
 node_modules/
