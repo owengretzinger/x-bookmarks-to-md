@@ -1,0 +1,6 @@
+.DS_Store
+.tokens.json
+bookmarks.jsonl
+bookmarks/
+.env
+node_modules/
